@@ -1470,6 +1470,13 @@
     "settings": [
       {
         "type": "checkbox",
+        "id": "mr_use_logo_assets",
+        "label": "Use the bundled transparent logo and favicon",
+        "default": true,
+        "info": "Uses the Makers Realm crest files that ship with the theme instead of the images chosen under Logo and Favicon. Untick to use your own uploads."
+      },
+      {
+        "type": "checkbox",
         "id": "mr_bottom_bar",
         "label": "Show the bottom bar on phones",
         "info": "Home, Shop, Search and Basket along the bottom of the screen on small screens.",

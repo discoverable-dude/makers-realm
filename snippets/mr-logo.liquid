@@ -1,0 +1,18 @@
+{% doc %}
+  The Makers Realm crest with a transparent background, bundled with the theme. Sized from Theme settings > Logo > Logo width.
+
+  @param {string} [class] - Extra CSS classes for the image.
+{% enddoc %}
+
+{%- assign mr_logo_width = settings.logo_width | default: 90 -%}
+{%- assign mr_logo_height = mr_logo_width | times: 383 | divided_by: 480 -%}
+<img
+  src="{{ 'mr-logo.png' | asset_url }}"
+  srcset="{{ 'mr-logo.png' | asset_url }} 480w"
+  sizes="{{ mr_logo_width }}px"
+  class="{{ class }}"
+  width="{{ mr_logo_width }}"
+  height="{{ mr_logo_height }}"
+  alt="{{ shop.name | escape }}"
+  fetchpriority="high"
+>
