@@ -9,6 +9,7 @@
  */
 {
   "current": {
+    "logo": "shopify://shop_images/shield_colour.jpg",
     "logo_width": 70,
     "favicon": "{{ shop.brand.square_logo }}",
     "type_header_font": "caveat_n4",
@@ -104,8 +105,8 @@
     "drawer_shadow_blur": 5,
     "badge_position": "bottom left",
     "badge_corner_radius": 40,
-    "sale_badge_color_scheme": "scheme-mr-red",
     "new_badge_days": 30,
+    "sale_badge_color_scheme": "scheme-mr-red",
     "sold_out_badge_color_scheme": "scheme-mr-red",
     "brand_headline": "",
     "brand_description": "<p></p>",
@@ -124,13 +125,13 @@
     "predictive_search_show_price": true,
     "currency_code_enabled": false,
     "cart_type": "drawer",
-    "mr_bottom_bar": true,
-    "delivery_note": "Dispatched from the UK",
     "show_vendor": false,
     "show_cart_note": true,
     "free_delivery_threshold": 75,
     "cart_drawer_collection": "top-picks",
     "cart_color_scheme": "scheme-mr-cream",
+    "mr_bottom_bar": true,
+    "delivery_note": "Dispatched from the UK",
     "sections": {
       "main-password-header": {
         "type": "main-password-header",
